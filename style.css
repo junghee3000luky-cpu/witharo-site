@@ -1316,3 +1316,6 @@ body{padding-bottom:76px;}
   letter-spacing:-.005em;
 }
 .byline b{color:var(--brand-deep);font-weight:700;}
+
+/* 메인 요금 기준 표는 조금 넓게 */
+.subtable--wide{max-width:760px;}
