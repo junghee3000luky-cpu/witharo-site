@@ -18,6 +18,7 @@
   --radius-sm:12px;
   --wrap:1140px;
   --head-h:62px;
+  --nav-h:42px;
   --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
           "Noto Sans KR", "Malgun Gothic", "맑은 고딕", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
@@ -328,7 +329,7 @@ button{font-family:inherit;}
 }
 
 /* ---------- 공통 섹션 헤드 ---------- */
-section[id],article[id]{scroll-margin-top:calc(var(--head-h) + 16px);}
+section[id],article[id],details[id]{scroll-margin-top:calc(var(--head-h) + var(--nav-h) + 16px);}
 
 .section-head{
   max-width:44rem;
@@ -562,7 +563,7 @@ section[id],article[id]{scroll-margin-top:calc(var(--head-h) + 16px);}
 .faq-list{border-top:1px solid var(--line);}
 @media (min-width:900px){
   .faq .wrap{grid-template-columns:330px minmax(0,1fr);column-gap:64px;}
-  .faq .section-head{margin-bottom:0;position:sticky;top:calc(var(--head-h) + 28px);}
+  .faq .section-head{margin-bottom:0;position:sticky;top:calc(var(--head-h) + var(--nav-h) + 28px);}
 }
 .faq-list details{border-bottom:1px solid var(--line);}
 .faq-list summary{
@@ -1457,4 +1458,175 @@ body{padding-bottom:76px;}
   .apt-trust h3{grid-column:2;grid-row:1;}
   .apt-trust p{grid-column:2;grid-row:2;}
   .apt-cta .btn{max-width:none;}
+}
+
+/* =====================================================
+   상단 메뉴 (질문·답변 Q&A 카테고리 허브 연결)
+   ===================================================== */
+.topnav{border-top:1px solid var(--line);}
+.topnav-list{
+  max-width:var(--wrap);
+  margin-inline:auto;
+  padding-inline:20px;
+  height:var(--nav-h);
+  display:flex;
+  align-items:center;
+  gap:4px;
+  overflow-x:auto;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:none;
+}
+.topnav-list::-webkit-scrollbar{display:none;}
+.topnav-list li{flex:none;}
+.topnav-list a{
+  display:inline-flex;
+  align-items:center;
+  height:32px;
+  padding:0 11px;
+  border-radius:999px;
+  font-size:13.5px;
+  font-weight:700;
+  letter-spacing:-.01em;
+  color:var(--ink-2);
+  white-space:nowrap;
+  transition:background-color .18s ease, color .18s ease;
+}
+.topnav-list a:hover{background:var(--soft);color:var(--brand-deep);}
+.topnav-list a.is-current{background:var(--brand-deep);color:#fff;}
+@media (max-width:559px){
+  :root{--nav-h:40px;}
+  .topnav-list a{height:30px;padding:0 10px;font-size:13px;}
+}
+
+/* =====================================================
+   질문·답변(Q&A) 카테고리 허브 (/apt/)
+   ===================================================== */
+.hub-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:16px;
+  margin-top:24px;
+}
+.hub-card{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  min-width:0;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:3px solid var(--brand);
+  border-radius:var(--radius);
+  padding:19px 20px 21px;
+}
+.hub-name{
+  font-size:clamp(1.2rem,3vw,1.42rem);
+  font-weight:800;
+  letter-spacing:-.025em;
+  line-height:1.3;
+}
+.hub-name a{color:var(--ink);}
+.hub-name a:hover{color:var(--brand-deep);}
+.hub-card .qa-facts{
+  grid-template-columns:1fr;
+  gap:7px;
+  margin-top:0;
+  border-top:1px solid var(--line);
+  padding-top:13px;
+}
+.hub-q{display:grid;gap:7px;}
+.hub-q-title{
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.04em;
+  color:var(--brand-deep);
+  line-height:1.5;
+}
+.hub-q-list{display:grid;gap:6px;}
+.hub-q-list a{
+  display:flex;
+  gap:8px;
+  font-size:13.8px;
+  font-weight:600;
+  line-height:1.55;
+  color:var(--ink-2);
+  padding:9px 11px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--bg);
+  transition:border-color .18s ease, color .18s ease;
+}
+.hub-q-list a::before{
+  content:"Q";
+  flex:none;
+  font-weight:800;
+  color:var(--brand-deep);
+}
+.hub-q-list a:hover{border-color:var(--brand);color:var(--ink);}
+.hub-link{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  margin-top:auto;
+  padding:12px 16px;
+  border-radius:var(--radius-sm);
+  background:var(--brand-deep);
+  color:#fff;
+  font-size:14.5px;
+  font-weight:800;
+  line-height:1.3;
+  text-align:center;
+  transition:background-color .18s ease;
+}
+.hub-link:hover{background:var(--brand-deep-ink);}
+
+.hub-weeks{display:grid;gap:12px;margin-top:22px;}
+.hub-week{
+  display:grid;
+  grid-template-columns:116px minmax(0,1fr);
+  gap:14px;
+  align-items:start;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius-sm);
+  padding:15px 16px;
+}
+.hub-week-label{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:1px;
+  background:var(--brand-deep);
+  color:#fff;
+  border-radius:10px;
+  padding:8px 6px;
+  font-size:14.5px;
+  font-weight:800;
+  line-height:1.25;
+  letter-spacing:-.01em;
+  text-align:center;
+}
+.hub-week-label span{font-size:11px;font-weight:700;opacity:.85;letter-spacing:.02em;}
+.hub-week-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:9px 14px;
+  align-items:start;
+}
+.hub-week-list li{display:flex;flex-direction:column;gap:1px;min-width:0;}
+.hub-week-list strong{
+  font-size:14.5px;
+  font-weight:800;
+  letter-spacing:-.02em;
+  line-height:1.4;
+  color:var(--ink);
+}
+.hub-week-list span{font-size:12.5px;color:var(--muted);line-height:1.5;}
+
+@media (max-width:559px){
+  .hub-grid{grid-template-columns:1fr;}
+  .hub-week{grid-template-columns:1fr;gap:10px;}
+  .hub-week-label{flex-direction:row;justify-content:flex-start;align-self:flex-start;gap:8px;padding:6px 11px;}
+  .hub-week-list{grid-template-columns:1fr;}
 }

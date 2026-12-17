@@ -62,6 +62,7 @@
 
 ## 안산 단지별 안내 페이지 (2026-12-17 첫 3곳 공개)
 
+- 질문·답변(Q&A) 허브(단지별 Q&A 모아보기, 1주차 3곳 공개 · 매주 3곳씩 2~7주차 17곳 추가 예정, 총 20개 단지): https://witharo.net/apt/
 단지마다 준공연월·세대수·구조가 달라, 배관·누수 증상과 확인 순서를 따로 적었습니다. 각 페이지에서 단지별 3줄 요약, 연식·구조별 배관·누수 해설, 작업 가능 범위(하수구·배관·누수탐지·누수공사), 10개 질문과 답변, 실제 현장 사진을 볼 수 있습니다.
 
 - 본오 한양아파트 (상록구 본오동, 1990년 준공 36년차, 2,222세대)
@@ -118,6 +119,7 @@
 ## 주요 페이지
 
 - 메인(안산·시흥 하수구 막힘 24시간 출동, 가격표·FAQ·출동 지역): https://witharo.net/
+- 질문·답변(Q&A) 허브(단지별 Q&A 모아보기): https://witharo.net/apt/
 - 안산 아파트 단지별 안내(2026-12-17 첫 3곳): https://witharo.net/apt/bono-hanyang.html · https://witharo.net/apt/hosu-daerim.html · https://witharo.net/apt/gojan6-prugio.html
 - 부천 사례(빌라 1층 오수 역류, 고압세척과 플렉시블 샤프트): https://witharo.net/bucheon.html
 - 인천 사례(부평 산곡동 베란다 하수관 결빙, 온수 고압세척): https://witharo.net/incheon.html
