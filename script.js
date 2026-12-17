@@ -54,6 +54,20 @@
 
   /* FAQ: 한 번에 하나만 열기 (원치 않으면 이 블록을 지우면 됩니다) */
   var details = document.querySelectorAll('.faq-list details');
+
+  /* 주소 끝이 #q1 같은 질문 앵커면 그 질문을 펼쳐서 보여 주기 (Q&A 허브의 주요 질문 링크용) */
+  var openFaqFromHash = function () {
+    var id = location.hash ? decodeURIComponent(location.hash.slice(1)) : '';
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target || target.tagName !== 'DETAILS') return;
+    var list = document.querySelector('.faq-list');
+    if (!list || list.contains(target) === false) return;
+    target.open = true;
+    target.scrollIntoView();
+  };
+  openFaqFromHash();
+  window.addEventListener('hashchange', openFaqFromHash);
   details.forEach(function (d) {
     d.addEventListener('toggle', function () {
       if (!d.open) return;
