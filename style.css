@@ -1418,6 +1418,8 @@ body{padding-bottom:76px;}
 }
 .apt-more{
   display:inline-block;
+  align-self:flex-start;
+  width:fit-content;
   margin-top:12px;
   font-size:13.5px;
   font-weight:700;
