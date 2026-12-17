@@ -1416,6 +1416,18 @@ body{padding-bottom:76px;}
   color:var(--ink-2);
   margin-bottom:auto;
 }
+.apt-more{
+  display:inline-block;
+  margin-top:12px;
+  font-size:13.5px;
+  font-weight:700;
+  color:var(--brand-deep);
+  text-decoration:none;
+  border-bottom:1px solid rgba(23,107,163,.35);
+  padding-bottom:1px;
+}
+.apt-more:hover{border-bottom-color:var(--brand-deep);}
+.apt-more::after{content:" →";}
 
 /* 섹션 하단 버튼과 안내 */
 .apt-cta{
