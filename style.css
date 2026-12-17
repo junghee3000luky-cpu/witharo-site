@@ -14,6 +14,10 @@
   --brand-deep:#0A6EA8;
   --brand-deep-ink:#075A8A;
   --soft:#EAF5FD;
+  --talk:#03C75A;          /* 네이버 톡톡 */
+  --talk-deep:#0B7A3B;
+  --talk-line:#BCE7CB;
+  --talk-soft:#F1FBF5;
   --radius:16px;
   --radius-sm:12px;
   --wrap:1140px;
@@ -102,6 +106,15 @@ button{font-family:inherit;}
 .btn-sm{padding:10px 14px;font-size:14px;}
 .btn-block{width:100%;}
 .btn-xl{font-size:19px;padding:18px 26px;border-radius:14px;}
+
+/* 네이버 톡톡: 전화 다음에 고르는 보조 문의 수단 */
+.btn-talk{
+  background:var(--talk-soft);
+  color:var(--talk-deep);
+  border-color:var(--talk-line);
+  font-weight:700;
+}
+.btn-talk:hover{background:#E6F8EE;border-color:var(--talk);color:var(--talk-deep);}
 
 /* ---------- 상단 바 ---------- */
 .topbar{
@@ -663,6 +676,19 @@ section[id],article[id],details[id]{scroll-margin-top:calc(var(--head-h) + var(-
   max-width:36em;
 }
 .cta .btn{width:100%;}
+.cta-actions{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  gap:10px;
+  width:100%;
+}
+.cta-ask-note{
+  font-size:12.5px;
+  line-height:1.5;
+  color:var(--muted);
+  text-align:center;
+}
 
 /* ---------- FOOTER ---------- */
 .footer{
@@ -758,6 +784,17 @@ section[id],article[id],details[id]{scroll-margin-top:calc(var(--head-h) + var(-
   color:var(--brand-deep);
 }
 .mb-sms svg{width:21px;height:21px;}
+.mb-talk{
+  flex:none;
+  width:52px;height:52px;
+  display:grid;place-items:center;
+  border-radius:var(--radius-sm);
+  background:var(--talk-soft);
+  border:1px solid var(--talk-line);
+  color:var(--talk-deep);
+}
+.mb-talk svg{width:21px;height:21px;}
+.mb-talk:active{background:#E6F8EE;}
 
 body{padding-bottom:76px;}
 
@@ -788,6 +825,7 @@ body{padding-bottom:76px;}
     gap:32px;
   }
   .cta .btn{width:auto;}
+  .cta-actions{width:auto;align-items:center;flex:none;}
   .footer-grid{grid-template-columns:1fr 1fr;row-gap:28px;}
 }
 
