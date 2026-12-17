@@ -1319,3 +1319,128 @@ body{padding-bottom:76px;}
 
 /* 메인 요금 기준 표는 조금 넓게 */
 .subtable--wide{max-width:760px;}
+
+/* =====================================================
+   안산 대단지 아파트 24시간 당일 출동 (후킹 섹션)
+   ===================================================== */
+.apt{
+  padding:clamp(46px,7vw,88px) 0;
+  background:radial-gradient(92% 72% at 0% 0%, #E8F5FE 0%, rgba(246,250,254,0) 60%);
+}
+.apt .section-head{max-width:52rem;}
+.apt-hook{
+  font-size:clamp(1.06rem,3.4vw,1.42rem);
+  font-weight:800;
+  letter-spacing:-.025em;
+  line-height:1.5;
+  color:var(--brand-deep-ink);
+  margin-bottom:12px;
+}
+
+/* 4가지 신뢰 포인트 */
+.apt-trust{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-bottom:clamp(22px,3.4vw,32px);
+}
+.apt-trust li{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-top:3px solid var(--brand);
+  border-radius:var(--radius-sm);
+  padding:15px 16px 17px;
+}
+.apt-icon{
+  width:34px;height:34px;
+  display:grid;place-items:center;
+  border-radius:10px;
+  background:var(--soft);
+  color:var(--brand-deep);
+  margin-bottom:2px;
+}
+.apt-icon svg{width:19px;height:19px;}
+.apt-trust h3{
+  font-size:15.5px;
+  font-weight:800;
+  letter-spacing:-.02em;
+  line-height:1.4;
+}
+.apt-trust p{
+  font-size:13.8px;
+  line-height:1.6;
+  color:var(--ink-2);
+}
+
+/* 단지별 공감 후킹 카드 */
+.apt-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(288px,1fr));
+  gap:16px;
+}
+.apt-card{
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:19px 20px 20px;
+  transition:border-color .2s ease, transform .2s ease;
+}
+.apt-card:hover{border-color:#BFDFF3;transform:translateY(-2px);}
+.apt-tag{
+  align-self:flex-start;
+  font-size:12.5px;
+  font-weight:800;
+  letter-spacing:-.01em;
+  color:var(--brand-deep);
+  background:var(--soft);
+  border-radius:999px;
+  padding:4px 11px;
+  line-height:1.4;
+}
+.apt-q{
+  font-size:16.5px;
+  font-weight:800;
+  letter-spacing:-.025em;
+  line-height:1.5;
+  color:var(--ink);
+}
+.apt-a{
+  font-size:14px;
+  line-height:1.65;
+  color:var(--ink-2);
+  margin-bottom:auto;
+}
+
+/* 섹션 하단 버튼과 안내 */
+.apt-cta{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:12px;
+  margin-top:clamp(22px,3.4vw,30px);
+}
+.apt-cta .btn{width:100%;max-width:360px;}
+.apt-foot{
+  font-size:12.5px;
+  line-height:1.6;
+  color:var(--muted);
+  max-width:46em;
+}
+
+@media (max-width:899px){
+  .apt-trust{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:559px){
+  .apt-trust{grid-template-columns:1fr;gap:10px;}
+  .apt-trust li{display:grid;grid-template-columns:34px 1fr;column-gap:13px;row-gap:2px;align-items:start;}
+  .apt-icon{grid-row:1 / span 2;margin-bottom:0;}
+  .apt-trust h3{grid-column:2;grid-row:1;}
+  .apt-trust p{grid-column:2;grid-row:2;}
+  .apt-cta .btn{max-width:none;}
+}

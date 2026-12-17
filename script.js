@@ -16,7 +16,7 @@
   /* 은은한 등장 모션 (모션 줄이기 설정이면 생략) */
   if (!reduceMotion && 'IntersectionObserver' in window) {
     var targets = document.querySelectorAll(
-      '.trust-grid li, .section-head, .p-card, .case-feature, .c-card, .faq-list details, .area-grid > *, .cta-inner > *'
+      '.trust-grid li, .apt-trust li, .section-head, .p-card, .apt-card, .case-feature, .c-card, .faq-list details, .area-grid > *, .cta-inner > *'
     );
 
     document.documentElement.classList.add('reveal-on');
