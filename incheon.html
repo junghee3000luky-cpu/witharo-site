@@ -123,6 +123,7 @@
 }
 </script>
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="images/sub-incheon-hero-480.avif 480w, images/sub-incheon-hero-800.avif 800w, images/sub-incheon-hero-1000.avif 1000w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="style.css?v=20261218-1">
 </head>
 <body>
@@ -172,6 +173,8 @@
           <span aria-current="page">인천</span>
         </nav>
 
+        <p class="hero-note" style="margin:0 0 10px;">이 페이지는 인천 실제 작업 사례입니다. 전담 출동 지역은 안산·시흥입니다.</p>
+
         <p class="kicker">인천 부평구 산곡동 · 빌라 베란다 하수관 결빙</p>
         <h1>인천 부평,<br>베란다 하수관이<br>얼었을 때</h1>
         <p class="lead">끓는 물부터 붓지 마세요. 부평구 산곡동 빌라에서 베란다 배수구가 얼어 물이 전혀 내려가지 않던 현장입니다. 입주민이 뜨거운 물을 부어봤지만 <strong>배관 안이 통째로 얼어</strong> 해결되지 않았고, 내시경으로 결빙 구간을 확인한 뒤 온수 고압세척으로 녹였습니다.</p>
@@ -202,7 +205,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="images/sub-incheon-hero.webp" width="1000" height="1250" alt="인천 부평 산곡동 빌라 1층 — 눈이 쌓인 야외 하수 맨홀을 열고 온수세척하는 작업" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="images/sub-incheon-hero-480.avif 480w, images/sub-incheon-hero-800.avif 800w, images/sub-incheon-hero-1000.avif 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="images/sub-incheon-hero-480.webp 480w, images/sub-incheon-hero-800.webp 800w, images/sub-incheon-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="images/sub-incheon-hero.webp?v=20261221" srcset="images/sub-incheon-hero-480.webp 480w, images/sub-incheon-hero-800.webp 800w, images/sub-incheon-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px" width="1000" height="1250" alt="인천 부평 산곡동 빌라 1층 — 눈이 쌓인 야외 하수 맨홀을 열고 온수세척하는 작업" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>인천 부평</span> 산곡동 빌라 외부 하수관, 눈 쌓인 맨홀</figcaption>
       </figure>
     </div>
@@ -292,17 +299,17 @@
 
       <div class="photo-pair">
         <figure>
-          <img src="images/case-frozen.webp" width="900" height="675" alt="겨울철 베란다 하수관 결빙 — 얼어붙은 배수구에 온수·스팀을 넣어 해빙한 뒤 배수를 확인하는 작업" loading="lazy">
+          <img decoding="async" src="images/case-frozen.webp?v=20261221" width="900" height="675" alt="겨울철 베란다 하수관 결빙 — 얼어붙은 배수구에 온수·스팀을 넣어 해빙한 뒤 배수를 확인하는 작업" loading="lazy">
           <figcaption>얼어붙은 배수구</figcaption>
         </figure>
         <figure>
-          <img src="images/sub-incheon-1.webp" width="900" height="675" alt="인천 부평 산곡동 내시경 — 관로 내시경 장비 조작부로 결빙·오염 구간을 확인하는 모습" loading="lazy">
+          <img decoding="async" src="images/sub-incheon-1.webp?v=20261221" width="900" height="675" alt="인천 부평 산곡동 내시경 — 관로 내시경 장비 조작부로 결빙·오염 구간을 확인하는 모습" loading="lazy">
           <figcaption>내시경으로 결빙 구간 확인</figcaption>
         </figure>
       </div>
 
       <figure class="photo-wide">
-        <img src="images/sub-incheon-2.webp" width="900" height="675" alt="인천 부평 산곡동 온수 고압세척 장비 — 결빙된 배관에 투입한 온수 고압세척기와 호스" loading="lazy">
+        <img decoding="async" src="images/sub-incheon-2.webp?v=20261221" width="900" height="675" alt="인천 부평 산곡동 온수 고압세척 장비 — 결빙된 배관에 투입한 온수 고압세척기와 호스" loading="lazy">
         <figcaption>현장에 투입한 고압세척 장비. 온수로 얼음을 녹이고, 같은 호스로 관 벽까지 씻어냅니다.</figcaption>
       </figure>
     </div>
@@ -345,6 +352,7 @@
       </ul>
 
       <h3 class="h3">이 순서로 확인하세요</h3>
+      <div class="table-scroll" tabindex="0">
       <table class="subtable">
         <caption>아파트·빌라 공통</caption>
         <thead>
@@ -356,6 +364,7 @@
           <tr><td>다른 집은 괜찮고 우리 집만</td><td>그 세대에 딸린 베란다·발코니 배관</td></tr>
         </tbody>
       </table>
+      </div>
     </div>
   </section>
 
@@ -527,6 +536,8 @@
       <p class="f-title">인근 출동 사례</p>
       <ul class="f-links">
         <li><a href="index.html">안산·시흥 (메인)</a></li>
+        <li><a href="leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="apt/">질문·답변(Q&amp;A) 모아보기</a></li>
         <li><a href="bucheon.html">부천 · 빌라 1층 역류</a></li>
         <li><a href="incheon.html">인천 · 베란다 결빙</a></li>

@@ -16,6 +16,7 @@
 <meta property="og:site_name" content="하형배관">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="../images/apt-hosu-hero-480.avif 480w, ../images/apt-hosu-hero-800.avif 800w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="../style.css?v=20261218-1">
 <script type="application/ld+json">
 {
@@ -61,46 +62,71 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "변기 막힘 뚫기"
+          "name": "변기 막힘 (40,000원부터)"
         },
-        "price": "40000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "40000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "싱크대 막힘 뚫기"
+          "name": "싱크대 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수구 막힘 뚫기"
+          "name": "하수구 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "욕실 배수구·스케일링"
+          "name": "욕실 배수구·스케일링 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수관로 고압세척"
+          "name": "고압세척 (400,000원부터)"
         },
-        "price": "400000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "400000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
@@ -138,10 +164,9 @@
   "description": "안산 단원구 호수공원 대림아파트(2001년 준공, 2,073세대) 세탁실·욕실 배수 역류, 싱크대 막힘, 트랩 악취와 누수탐지 안내. 합류 가지관부터 확인하고, 작업 전 견적 안내 후 동의 시 진행. 24시간 010-5622-5550.",
   "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
     "priceCurrency": "KRW",
-    "price": "40000",
-    "description": "현장 확인 후 범위와 비용을 먼저 안내하고 동의 시 진행 (누수탐지·누수공사는 금액 미정)"
+    "availability": "https://schema.org/InStock",
+    "description": "현장 확인 후 견적, 방문 상담 무료"
   }
 }
 </script>
@@ -303,7 +328,9 @@
         <nav class="crumb" aria-label="현재 위치">
           <a href="../index.html">홈</a>
           <span class="sep" aria-hidden="true">›</span>
-          <a href="./">질문·답변(Q&amp;A)</a>
+          <a href="./">아파트</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <a href="ansan.html">안산 아파트</a>
           <span class="sep" aria-hidden="true">›</span>
           <span aria-current="page">호수공원 대림아파트</span>
         </nav>
@@ -339,7 +366,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="../images/apt-hosu-hero.webp" width="1000" height="1333" alt="호수공원 대림아파트 석션 작업 — 주방 싱크대 배관에 석션 장비를 연결해 기름 덩어리를 흡입하는 현장" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="../images/apt-hosu-hero-480.avif 480w, ../images/apt-hosu-hero-800.avif 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="../images/apt-hosu-hero-480.webp 480w, ../images/apt-hosu-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="../images/apt-hosu-hero.webp?v=20261221" srcset="../images/apt-hosu-hero-480.webp 480w, ../images/apt-hosu-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px" width="800" height="1066" alt="안산 호수공원 대림아파트 석션 작업 — 주방 싱크대 배관에 석션 장비를 연결해 기름 덩어리를 흡입하는 현장" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>안산 고잔동</span> 아파트 주방 싱크대 막힘 · 석션 장비로 배관 안 이물질 제거</figcaption>
       </figure>
     </div>
@@ -432,7 +463,7 @@
 
       <div class="case-grid">
         <article class="c-card">
-          <img src="../images/apt-hosu-1.webp" width="1000" height="1333" alt="호수공원 대림아파트 욕실 바닥 배수구 — 커버를 열고 트랩 안쪽에 쌓인 이물질을 확인하는 모습" loading="lazy">
+          <img decoding="async" src="../images/apt-hosu-1.webp?v=20261221" width="1000" height="1333" alt="호수공원 대림아파트 욕실 바닥 배수구 — 커버를 열고 트랩 안쪽에 쌓인 이물질을 확인하는 모습" loading="lazy">
           <div class="c-body">
             <p class="c-tag">욕실 바닥 배수구</p>
             <h3>바닥 배수구는 트랩부터</h3>
@@ -440,7 +471,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-hosu-2.webp" width="800" height="1067" alt="호수공원 대림아파트 트랩 분해 점검 — 분해한 트랩 안쪽에 굳은 슬러지가 가득 찬 상태" loading="lazy">
+          <img decoding="async" src="../images/apt-hosu-2.webp?v=20261221" width="800" height="1067" alt="호수공원 대림아파트 트랩 분해 점검 — 분해한 트랩 안쪽에 굳은 슬러지가 가득 찬 상태" loading="lazy">
           <div class="c-body">
             <p class="c-tag">트랩 분해 점검</p>
             <h3>트랩 안쪽은 이렇게 막힙니다</h3>
@@ -448,7 +479,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-hosu-3.webp" width="900" height="1200" alt="호수공원 대림아파트 내시경 확인 — 모니터 화면으로 막힌 구간을 확인하는 배관 내시경 작업" loading="lazy">
+          <img decoding="async" src="../images/apt-hosu-3.webp?v=20261221" width="900" height="1200" alt="호수공원 대림아파트 내시경 확인 — 모니터 화면으로 막힌 구간을 확인하는 배관 내시경 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">내시경 확인</p>
             <h3>막힌 구간은 화면으로</h3>
@@ -456,7 +487,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-hosu-hero.webp" width="1000" height="1333" alt="호수공원 대림아파트 석션 작업 — 주방 싱크대 배관에 석션 장비를 연결해 기름 덩어리를 흡입하는 현장" loading="lazy">
+          <img decoding="async" src="../images/apt-hosu-hero.webp?v=20261221" width="800" height="1066" alt="안산 호수공원 대림아파트 석션 작업 — 주방 싱크대 배관에 석션 장비를 연결해 기름 덩어리를 흡입하는 현장" loading="lazy">
           <div class="c-body">
             <p class="c-tag">석션 작업</p>
             <h3>기름 덩어리는 빨아서 꺼냅니다</h3>
@@ -651,7 +682,10 @@
       <p class="f-title">아파트 안내</p>
       <ul class="f-links">
         <li><a href="../index.html#apt">아파트 전체</a></li>
-        <li><a href="./">질문·답변(Q&amp;A) 허브</a></li>
+        <li><a href="./">아파트 Q&amp;A 허브</a></li>
+        <li><a href="ansan.html">안산 아파트 10곳</a></li>
+        <li><a href="../leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="../leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="bono-hanyang.html">본오 한양아파트</a></li>
         <li><a href="hosu-daerim.html">호수공원 대림아파트</a></li>
         <li><a href="gojan6-prugio.html">안산고잔6차 푸르지오</a></li>

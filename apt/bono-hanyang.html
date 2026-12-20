@@ -16,6 +16,7 @@
 <meta property="og:site_name" content="하형배관">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="../images/apt-bono-hero-480.avif 480w, ../images/apt-bono-hero-800.avif 800w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="../style.css?v=20261218-1">
 <script type="application/ld+json">
 {
@@ -61,46 +62,71 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "변기 막힘 뚫기"
+          "name": "변기 막힘 (40,000원부터)"
         },
-        "price": "40000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "40000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "싱크대 막힘 뚫기"
+          "name": "싱크대 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수구 막힘 뚫기"
+          "name": "하수구 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "욕실 배수구·스케일링"
+          "name": "욕실 배수구·스케일링 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수관로 고압세척"
+          "name": "고압세척 (400,000원부터)"
         },
-        "price": "400000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "400000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
@@ -138,10 +164,9 @@
   "description": "안산 상록구 본오 한양아파트(1990년 준공, 2,222세대) 하수구·싱크대·변기 막힘과 누수탐지·누수공사 안내. 36년 된 급수·배수관 상태에 맞춰 내시경으로 확인하고, 작업 전 견적 안내 후 동의 시 진행. 24시간 010-5622-5550.",
   "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
     "priceCurrency": "KRW",
-    "price": "40000",
-    "description": "현장 확인 후 범위와 비용을 먼저 안내하고 동의 시 진행 (누수탐지·누수공사는 금액 미정)"
+    "availability": "https://schema.org/InStock",
+    "description": "현장 확인 후 견적, 방문 상담 무료"
   }
 }
 </script>
@@ -303,7 +328,9 @@
         <nav class="crumb" aria-label="현재 위치">
           <a href="../index.html">홈</a>
           <span class="sep" aria-hidden="true">›</span>
-          <a href="./">질문·답변(Q&amp;A)</a>
+          <a href="./">아파트</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <a href="ansan.html">안산 아파트</a>
           <span class="sep" aria-hidden="true">›</span>
           <span aria-current="page">본오 한양아파트</span>
         </nav>
@@ -339,7 +366,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="../images/apt-bono-hero.webp" width="800" height="1067" alt="본오 한양아파트 오수배관 교체 현장 — 36년 된 단지에서 상태가 나쁜 구간만 새 배관으로 바꾸는 작업" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="../images/apt-bono-hero-480.avif 480w, ../images/apt-bono-hero-800.avif 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="../images/apt-bono-hero-480.webp 480w, ../images/apt-bono-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="../images/apt-bono-hero.webp?v=20261221" srcset="../images/apt-bono-hero-480.webp 480w, ../images/apt-bono-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px" width="800" height="1067" alt="안산 본오 한양아파트 오수배관 교체 현장 — 36년 된 단지에서 상태가 나쁜 구간만 새 배관으로 바꾸는 작업" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>안산 성곡동</span> 오수배관 교체 현장 · 배관을 열어 이음부와 관 상태 확인</figcaption>
       </figure>
     </div>
@@ -432,7 +463,7 @@
 
       <div class="case-grid">
         <article class="c-card">
-          <img src="../images/apt-bono-1.webp" width="900" height="675" alt="본오 한양아파트 오수관 이음부 점검 — 흙을 파내고 드러난 PVC 배관의 이음부가 벌어졌는지 확인하는 모습" loading="lazy">
+          <img decoding="async" src="../images/apt-bono-1.webp?v=20261221" width="900" height="675" alt="본오 한양아파트 오수관 이음부 점검 — 흙을 파내고 드러난 PVC 배관의 이음부가 벌어졌는지 확인하는 모습" loading="lazy">
           <div class="c-body">
             <p class="c-tag">배관 이음부 확인</p>
             <h3>이음부가 벌어졌는지부터 봅니다</h3>
@@ -440,7 +471,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-bono-2.webp" width="1000" height="1333" alt="본오 한양아파트 누수 확인 — 바닥 마감재를 걷어내고 젖은 범위를 확인해 보수 범위를 정하는 작업" loading="lazy">
+          <img decoding="async" src="../images/apt-bono-2.webp?v=20261221" width="1000" height="1333" alt="본오 한양아파트 누수 확인 — 바닥 마감재를 걷어내고 젖은 범위를 확인해 보수 범위를 정하는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">누수 확인</p>
             <h3>누수는 뜯기 전에 범위부터</h3>
@@ -448,7 +479,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-bono-3.webp" width="800" height="600" alt="본오 한양아파트 고압세척 준비 — 계단실과 주변을 비닐로 보양하고 사다리와 장비를 세팅한 현장" loading="lazy">
+          <img decoding="async" src="../images/apt-bono-3.webp?v=20261221" width="800" height="600" alt="본오 한양아파트 고압세척 준비 — 계단실과 주변을 비닐로 보양하고 사다리와 장비를 세팅한 현장" loading="lazy">
           <div class="c-body">
             <p class="c-tag">고압세척 준비</p>
             <h3>고압세척은 보양부터</h3>
@@ -456,7 +487,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-bono-hero.webp" width="800" height="1067" alt="본오 한양아파트 오수배관 교체 현장 — 36년 된 단지에서 상태가 나쁜 구간만 새 배관으로 바꾸는 작업" loading="lazy">
+          <img decoding="async" src="../images/apt-bono-hero.webp?v=20261221" width="800" height="1067" alt="안산 본오 한양아파트 오수배관 교체 현장 — 36년 된 단지에서 상태가 나쁜 구간만 새 배관으로 바꾸는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">배관 교체</p>
             <h3>확인된 구간만 교체합니다</h3>
@@ -651,7 +682,10 @@
       <p class="f-title">아파트 안내</p>
       <ul class="f-links">
         <li><a href="../index.html#apt">아파트 전체</a></li>
-        <li><a href="./">질문·답변(Q&amp;A) 허브</a></li>
+        <li><a href="./">아파트 Q&amp;A 허브</a></li>
+        <li><a href="ansan.html">안산 아파트 10곳</a></li>
+        <li><a href="../leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="../leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="bono-hanyang.html">본오 한양아파트</a></li>
         <li><a href="hosu-daerim.html">호수공원 대림아파트</a></li>
         <li><a href="gojan6-prugio.html">안산고잔6차 푸르지오</a></li>

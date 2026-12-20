@@ -123,6 +123,7 @@
 }
 </script>
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="images/sub-anyang-hero-480.avif 480w, images/sub-anyang-hero-800.avif 800w, images/sub-anyang-hero-1000.avif 1000w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="style.css?v=20261218-1">
 </head>
 <body>
@@ -172,6 +173,8 @@
           <span aria-current="page">안양</span>
         </nav>
 
+        <p class="hero-note" style="margin:0 0 10px;">이 페이지는 안양 실제 작업 사례입니다. 전담 출동 지역은 안산·시흥입니다.</p>
+
         <p class="kicker">안양 · 아파트 변기 배관 막힘 / 상가 하수구 역류</p>
         <h1>안양 아파트 변기 막힘,<br>변기만 뚫어서는<br>안 될 때가 있습니다</h1>
         <p class="lead">안양 아파트에서 변기 물이 안 내려가다 역류하던 현장입니다. 변기 안이 아니라 <strong>배관 깊숙이</strong> 오래된 기름 찌꺼기와 이물질이 엉켜 있었습니다. 카메라로 확인한 뒤 스프링과 흡입 장비로 꺼내고, 스케일링까지 마쳤습니다.</p>
@@ -202,7 +205,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="images/sub-anyang-hero.webp" width="1000" height="1250" alt="안양 아파트 욕실 오수구 — 변기를 분리한 바닥 오수구에 찌꺼기가 붙어 물이 안 내려가던 상태" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="images/sub-anyang-hero-480.avif 480w, images/sub-anyang-hero-800.avif 800w, images/sub-anyang-hero-1000.avif 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="images/sub-anyang-hero-480.webp 480w, images/sub-anyang-hero-800.webp 800w, images/sub-anyang-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="images/sub-anyang-hero.webp?v=20261221" srcset="images/sub-anyang-hero-480.webp 480w, images/sub-anyang-hero-800.webp 800w, images/sub-anyang-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px" width="1000" height="1250" alt="안양 아파트 욕실 오수구 — 변기를 분리한 바닥 오수구에 찌꺼기가 붙어 물이 안 내려가던 상태" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>안양 아파트</span> 변기 분리 후 바닥 오수구, 작업 전</figcaption>
       </figure>
     </div>
@@ -248,11 +255,11 @@
         </div>
         <div class="cf-pair">
           <figure>
-            <img src="images/sub-anyang-before.webp" width="900" height="600" alt="안양 아파트 화장실 작업 전 — 변기를 분리한 오수구 주변에 기름때와 찌꺼기가 붙어 있는 상태" loading="lazy">
+            <img decoding="async" src="images/sub-anyang-before.webp?v=20261221" width="900" height="600" alt="안양 아파트 화장실 작업 전 — 변기를 분리한 오수구 주변에 기름때와 찌꺼기가 붙어 있는 상태" loading="lazy">
             <figcaption>작업 전</figcaption>
           </figure>
           <figure>
-            <img src="images/sub-anyang-after.webp" width="900" height="600" alt="안양 아파트 화장실 작업 후 — 변기를 다시 설치하고 바닥을 정리한 모습" loading="lazy">
+            <img decoding="async" src="images/sub-anyang-after.webp?v=20261221" width="900" height="600" alt="안양 아파트 화장실 작업 후 — 변기를 다시 설치하고 바닥을 정리한 모습" loading="lazy">
             <figcaption>작업 후</figcaption>
           </figure>
         </div>
@@ -281,7 +288,7 @@
 
       <div class="case-grid" style="margin-top:26px;">
         <article class="c-card">
-          <img src="images/sub-anyang-1.webp" width="900" height="675" alt="안양 아파트 내시경 점검 — 모니터 화면으로 배관 안쪽 상태를 확인하는 작업" loading="lazy">
+          <img decoding="async" src="images/sub-anyang-1.webp?v=20261221" width="900" height="675" alt="안양 아파트 내시경 점검 — 모니터 화면으로 배관 안쪽 상태를 확인하는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">내시경 점검</p>
             <h3>눈으로 보이지 않는 곳을 먼저 봅니다</h3>
@@ -289,7 +296,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="images/sub-anyang-2.webp" width="900" height="675" alt="안양 아파트 변기 막힘 — 스프링 장비로 변기 안쪽에 걸린 이물질을 감아 빼내는 작업" loading="lazy">
+          <img decoding="async" src="images/sub-anyang-2.webp?v=20261221" width="900" height="675" alt="안양 아파트 변기 막힘 — 스프링 장비로 변기 안쪽에 걸린 이물질을 감아 빼내는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">스프링 장비</p>
             <h3>배관 깊숙이 걸린 것은 감아서</h3>
@@ -328,11 +335,11 @@
 
       <div class="photo-pair">
         <figure>
-          <img src="images/sub-anyang-3.webp" width="900" height="675" alt="안양 상가 천장 배관 작업 — 사다리를 세우고 천장 안 배관을 보양한 뒤 작업하는 현장" loading="lazy">
+          <img decoding="async" src="images/sub-anyang-3.webp?v=20261221" width="900" height="675" alt="안양 상가 천장 배관 작업 — 사다리를 세우고 천장 안 배관을 보양한 뒤 작업하는 현장" loading="lazy">
           <figcaption>상가 천장 배관 작업</figcaption>
         </figure>
         <figure>
-          <img src="images/sub-anyang-4.webp" width="900" height="675" alt="안양 상가 천장 배관 — 내시경 카메라 화면으로 관 안쪽 막힘 상태를 확인하는 모습" loading="lazy">
+          <img decoding="async" src="images/sub-anyang-4.webp?v=20261221" width="900" height="675" alt="안양 상가 천장 배관 — 내시경 카메라 화면으로 관 안쪽 막힘 상태를 확인하는 모습" loading="lazy">
           <figcaption>배관 안쪽 확인</figcaption>
         </figure>
       </div>
@@ -359,6 +366,7 @@
       </ul>
 
       <h3 class="h3">부르기 전에 확인할 것</h3>
+      <div class="table-scroll" tabindex="0">
       <table class="subtable">
         <caption>전화로 알려주시면 시간이 줄어듭니다</caption>
         <thead>
@@ -370,6 +378,7 @@
           <tr><td>전에 뚫은 적이 있는지</td><td>같은 자리 재발이면 관 상태를 먼저 봐야 합니다</td></tr>
         </tbody>
       </table>
+      </div>
     </div>
   </section>
 
@@ -543,6 +552,8 @@
       <p class="f-title">인근 출동 사례</p>
       <ul class="f-links">
         <li><a href="index.html">안산·시흥 (메인)</a></li>
+        <li><a href="leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="apt/">질문·답변(Q&amp;A) 모아보기</a></li>
         <li><a href="bucheon.html">부천 · 빌라 1층 역류</a></li>
         <li><a href="incheon.html">인천 · 베란다 결빙</a></li>

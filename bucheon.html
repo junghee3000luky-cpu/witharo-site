@@ -123,6 +123,7 @@
 }
 </script>
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="images/sub-bucheon-hero-480.avif 480w, images/sub-bucheon-hero-800.avif 800w, images/sub-bucheon-hero-1000.avif 1000w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="style.css?v=20261218-1">
 </head>
 <body>
@@ -172,6 +173,8 @@
           <span aria-current="page">부천</span>
         </nav>
 
+        <p class="hero-note" style="margin:0 0 10px;">이 페이지는 부천 실제 작업 사례입니다. 전담 출동 지역은 안산·시흥입니다.</p>
+
         <p class="kicker">부천 오정구 고강동 · 빌라 1층 오수 역류</p>
         <h1>부천 빌라 1층,<br>물을 안 썼는데<br>욕실로 올라올 때</h1>
         <p class="lead">2026년 11월, 부천 고강동 빌라 1층에서 오수가 올라오던 현장입니다. 고압세척만으로는 물 빠짐이 돌아오지 않아서, 변기를 잠시 분리하고 <strong>플렉시블 샤프트</strong>로 물티슈·걸레 덩어리를 꺼냈습니다.</p>
@@ -202,7 +205,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="images/sub-bucheon-hero.webp" width="1000" height="1250" alt="부천 고강동 빌라 1층 욕실 — 바닥 배수구 고압세척으로 관 벽까지 씻어내는 현장" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="images/sub-bucheon-hero-480.avif 480w, images/sub-bucheon-hero-800.avif 800w, images/sub-bucheon-hero-1000.avif 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="images/sub-bucheon-hero-480.webp 480w, images/sub-bucheon-hero-800.webp 800w, images/sub-bucheon-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="images/sub-bucheon-hero.webp?v=20261221" srcset="images/sub-bucheon-hero-480.webp 480w, images/sub-bucheon-hero-800.webp 800w, images/sub-bucheon-hero-1000.webp 1000w" sizes="(max-width: 600px) 100vw, 480px" width="1000" height="1250" alt="부천 고강동 빌라 1층 욕실 — 바닥 배수구 고압세척으로 관 벽까지 씻어내는 현장" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>2026.11</span> 부천 고강동 빌라 1층 욕실 바닥 배수구</figcaption>
       </figure>
     </div>
@@ -301,7 +308,7 @@
 
       <div class="case-grid" style="margin-top:26px;">
         <article class="c-card">
-          <img src="images/sub-bucheon-1.webp" width="900" height="675" alt="부천 고강동 고압세척 노즐 — 물줄기만으로는 빠지지 않던 기름 덩어리가 노즐에 걸려 나온 모습" loading="lazy">
+          <img decoding="async" src="images/sub-bucheon-1.webp?v=20261221" width="900" height="675" alt="부천 고강동 고압세척 노즐 — 물줄기만으로는 빠지지 않던 기름 덩어리가 노즐에 걸려 나온 모습" loading="lazy">
           <div class="c-body">
             <p class="c-tag">고압세척 노즐</p>
             <h3>물줄기만으로는 안 빠지는 덩어리</h3>
@@ -309,7 +316,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="images/sub-bucheon-2.webp" width="900" height="675" alt="부천 고강동 변기 분리·샤프트 — 변기를 분리하고 바닥 오수관으로 샤프트 장비를 넣는 작업" loading="lazy">
+          <img decoding="async" src="images/sub-bucheon-2.webp?v=20261221" width="900" height="675" alt="부천 고강동 변기 분리·샤프트 — 변기를 분리하고 바닥 오수관으로 샤프트 장비를 넣는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">변기 분리 · 샤프트</p>
             <h3>결국 꺼내야 끝나는 경우</h3>
@@ -319,6 +326,7 @@
       </div>
 
       <h3 class="h3">원인에 따라 장비가 갈립니다</h3>
+      <div class="table-scroll" tabindex="0">
       <table class="subtable">
         <caption>현장에서 판단하는 기준</caption>
         <thead>
@@ -329,6 +337,7 @@
           <tr><td>걸레, 천처럼 크고 질긴 덩어리</td><td>플렉시블 샤프트로 감아서 꺼내기</td></tr>
         </tbody>
       </table>
+      </div>
     </div>
   </section>
 
@@ -550,6 +559,8 @@
       <p class="f-title">인근 출동 사례</p>
       <ul class="f-links">
         <li><a href="index.html">안산·시흥 (메인)</a></li>
+        <li><a href="leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="apt/">질문·답변(Q&amp;A) 모아보기</a></li>
         <li><a href="bucheon.html">부천 · 빌라 1층 역류</a></li>
         <li><a href="incheon.html">인천 · 베란다 결빙</a></li>

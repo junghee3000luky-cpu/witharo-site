@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=20261218-1">
+<link rel="stylesheet" href="../style.css?v=20261221-1">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -62,46 +62,71 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "변기 막힘 뚫기"
+          "name": "변기 막힘 (40,000원부터)"
         },
-        "price": "40000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "40000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "싱크대 막힘 뚫기"
+          "name": "싱크대 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수구 막힘 뚫기"
+          "name": "하수구 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "욕실 배수구·스케일링"
+          "name": "욕실 배수구·스케일링 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수관로 고압세척"
+          "name": "고압세척 (400,000원부터)"
         },
-        "price": "400000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "400000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
@@ -128,9 +153,9 @@
   "@id": "https://witharo.net/apt/#collection",
   "url": "https://witharo.net/apt/",
   "name": "안산·시흥 아파트 배관·하수구·누수 Q&A 모아보기",
-  "description": "안산·시흥 아파트 단지별 하수구·싱크대 막힘과 누수탐지·누수공사 질문과 답변을 한곳에 모았습니다. 1주차 공개 단지 본오 한양아파트·호수공원 대림아파트·안산고잔6차 푸르지오의 3줄 요약·주요 질문·단지별 안내 링크. 매주 3곳씩 2~7주차 단지 추가 예정. 24시간 010-5622-5550.",
+  "description": "안산·시흥 아파트 단지별 하수구·싱크대 막힘과 누수 탐지·누수공사 질문과 답변을 한곳에 모으는 입구 페이지입니다. 안산 아파트 10곳·시흥 아파트 10곳 두 카테고리로 나누며, 1주차 공개 단지 본오 한양아파트·호수공원 대림아파트·안산고잔6차 푸르지오 3곳의 Q&A를 볼 수 있습니다. 매주 3곳씩 순차 공개. 24시간 010-5622-5550.",
   "inLanguage": "ko-KR",
-  "dateModified": "2026-12-17",
+  "dateModified": "2026-12-21",
   "isPartOf": {
     "@id": "https://witharo.net/#website"
   },
@@ -140,6 +165,10 @@
   "publisher": {
     "@id": "https://witharo.net/#plumber"
   },
+  "hasPart": [
+    {"@id": "https://witharo.net/apt/ansan.html"},
+    {"@id": "https://witharo.net/apt/siheung.html"}
+  ],
   "mainEntity": {
     "@type": "ItemList",
     "name": "안산·시흥 아파트 단지별 Q&A (1주차 공개 3곳)",
@@ -206,7 +235,7 @@
       "name": "아직 공개되지 않은 단지의 Q&A는 언제 볼 수 있나요?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "안산·시흥 20개 단지의 Q&A를 매주 3곳씩 7주에 걸쳐 차례로 공개합니다. 1주차 3개 단지는 지금 이 페이지에서 볼 수 있고, 2~7주차 17개 단지는 아래 공개 순서에 이름만 먼저 표시해 두었습니다. 공개가 완료되면 이 페이지와 메인 페이지의 아파트 안내에서 바로 연결됩니다."
+        "text": "안산·시흥 20개 단지의 Q&A를 매주 3곳씩 7주에 걸쳐 차례로 공개합니다. 1주차 3개 단지는 지금 이 페이지에서 볼 수 있고, 2~7주차 17개 단지는 아래 안산 아파트·시흥 아파트 카테고리에서 단지 이름과 공개 순서를 확인할 수 있습니다. 공개가 완료되면 해당 카테고리와 메인 아파트 안내에서 바로 연결됩니다."
       }
     },
     {
@@ -320,7 +349,7 @@
 
       <ul class="symptom-chips" aria-label="페이지 안에서 바로 찾기">
         <li><a href="#week1">1주차 공개 단지 3곳</a></li>
-        <li><a href="#upcoming">안산 10곳 · 시흥 10곳</a></li>
+        <li><a href="#regions">안산 아파트 · 시흥 아파트</a></li>
         <li><a href="#workplace-qa">주택·상가·공단 Q&amp;A</a></li>
         <li><a href="#hub-faq">허브 이용 안내</a></li>
       </ul>
@@ -414,76 +443,50 @@
     </div>
   </section>
 
-  <!-- 안산 아파트 10곳 · 시흥 아파트 10곳 (지역별) -->
-  <section class="sec" id="upcoming" aria-labelledby="upcoming-title">
+  <!-- 지역 카테고리 (안산 아파트 · 시흥 아파트) -->
+  <section class="sec" id="regions" aria-labelledby="regions-title">
     <div class="wrap">
       <header class="section-head">
-        <p class="kicker">안산 아파트 10곳 · 시흥 아파트 10곳</p>
-        <h2 id="upcoming-title">안산 10곳, 시흥 10곳 — 매주 3곳씩 차례로 공개합니다</h2>
-        <p class="lead">안산·시흥 20개 단지를 <strong>지역별로 나눠</strong> 한눈에 보이게 정리했습니다. 1주차 3곳은 지금 바로 볼 수 있고, 나머지 17곳은 매주 3곳씩 7주에 걸쳐 공개합니다. 단지는 공개가 완료되면 이 페이지와 <a href="../index.html#apt" style="color:var(--brand-deep);font-weight:700;">아파트 안내</a>에서 바로 연결됩니다. 아직 공개되지 않은 단지의 질문은 전화 010-5622-5550으로 바로 안내합니다.</p>
+        <p class="kicker">지역 카테고리</p>
+        <h2 id="regions-title">안산 아파트 · 시흥 아파트 두 카테고리로 나눴습니다</h2>
+        <p class="lead">단지 목록은 해당 지역 카테고리에서 한눈에 볼 수 있습니다. 공개된 단지는 카드에서 단지별 Q&amp;A로 바로 연결되고, 준비 중인 단지는 매주 3곳씩 차례로 공개합니다.</p>
       </header>
 
-      <div class="hub-regions">
-        <article class="hub-region">
-          <div class="hub-region-head">
-            <h3>안산 아파트 <span>10곳</span></h3>
-            <p>상록구 · 단원구 · 1~4주차 공개</p>
-          </div>
-          <ol class="hub-region-list">
-            <li class="is-open"><a class="hub-region-link" href="bono-hanyang.html">본오 한양아파트</a><em class="hub-week-tag">1주차 공개</em><span class="hub-region-meta">상록구 본오동 · 1990년 · 2,222세대</span></li>
-            <li class="is-open"><a class="hub-region-link" href="hosu-daerim.html">호수공원 대림아파트</a><em class="hub-week-tag">1주차 공개</em><span class="hub-region-meta">단원구 고잔동 · 2001년 · 2,073세대</span></li>
-            <li class="is-open"><a class="hub-region-link" href="gojan6-prugio.html">안산고잔6차 푸르지오</a><em class="hub-week-tag">1주차 공개</em><span class="hub-region-meta">상록구 사동 · 2005년 · 1,790세대</span></li>
-            <li><span class="hub-region-link">본오 신안1차</span><em class="hub-week-tag">2주차</em><span class="hub-region-meta">상록구 본오동 · 1993년 · 2,132세대</span></li>
-            <li><span class="hub-region-link">성포 선경아파트</span><em class="hub-week-tag">2주차</em><span class="hub-region-meta">상록구 성포동 · 1990년 · 1,768세대</span></li>
-            <li><span class="hub-region-link">선부 공작한양아파트</span><em class="hub-week-tag">2주차</em><span class="hub-region-meta">단원구 선부동 · 1992년 · 2,040세대</span></li>
-            <li><span class="hub-region-link">호수마을 풍림아이원</span><em class="hub-week-tag">3주차</em><span class="hub-region-meta">단원구 초지동 · 2000년 · 2,001세대</span></li>
-            <li><span class="hub-region-link">행복한마을 서해그랑블</span><em class="hub-week-tag">3주차</em><span class="hub-region-meta">단원구 초지동 · 2004년 · 1,954세대</span></li>
-            <li><span class="hub-region-link">안산 레이크타운 푸르지오</span><em class="hub-week-tag">3주차</em><span class="hub-region-meta">단원구 고잔동 · 2016년 · 1,569세대</span></li>
-            <li><span class="hub-region-link">군자주공 12단지</span><em class="hub-week-tag">4주차</em><span class="hub-region-meta">단원구 선부동 · 1991년 · 1,620세대</span></li>
-          </ol>
-        </article>
-        <article class="hub-region">
-          <div class="hub-region-head">
-            <h3>시흥 아파트 <span>10곳</span></h3>
-            <p>월곶동 · 은행동 · 대야동 · 능곡동 · 정왕동 · 배곧동 · 4~7주차 공개</p>
-          </div>
-          <ol class="hub-region-list">
-            <li><span class="hub-region-link">진주마을 풍림아이원 1차</span><em class="hub-week-tag">4주차</em><span class="hub-region-meta">월곶동 · 2002년 · 2,560세대</span></li>
-            <li><span class="hub-region-link">은행 대우푸르지오 3차</span><em class="hub-week-tag">4주차</em><span class="hub-region-meta">은행동 · 1998년 · 1,272세대</span></li>
-            <li><span class="hub-region-link">은행 4차 푸르지오</span><em class="hub-week-tag">5주차</em><span class="hub-region-meta">은행동 · 2004년 · 1,216세대</span></li>
-            <li><span class="hub-region-link">대야 은행 서해아파트</span><em class="hub-week-tag">5주차</em><span class="hub-region-meta">대야동 · 1997년 · 615세대</span></li>
-            <li><span class="hub-region-link">시흥 능곡 신안인스빌</span><em class="hub-week-tag">5주차</em><span class="hub-region-meta">능곡동 · 2008년 · 394세대</span></li>
-            <li><span class="hub-region-link">정왕 시화 두산아파트</span><em class="hub-week-tag">6주차</em><span class="hub-region-meta">정왕동 · 1996년 · 930세대</span></li>
-            <li><span class="hub-region-link">정왕 시화 청솔아파트</span><em class="hub-week-tag">6주차</em><span class="hub-region-meta">정왕동 · 1999년 · 750세대</span></li>
-            <li><span class="hub-region-link">시흥 배곧 SK뷰</span><em class="hub-week-tag">6주차</em><span class="hub-region-meta">배곧동 · 2015년 · 1,443세대</span></li>
-            <li><span class="hub-region-link">배곧 호반베르디움 센트럴파크</span><em class="hub-week-tag">7주차</em><span class="hub-region-meta">배곧동 · 2015년 · 1,414세대</span></li>
-            <li><span class="hub-region-link">배곧 호반베르디움 2차 더프라임</span><em class="hub-week-tag">7주차</em><span class="hub-region-meta">배곧동 · 2016년 · 1,206세대</span></li>
-          </ol>
-        </article>
+      <div class="hub-cats">
+        <a class="hub-cat" id="ansan" href="ansan.html">
+          <span class="hub-cat-kicker">안산 상록구 · 단원구</span>
+          <h3>안산 아파트 10곳</h3>
+          <p>공개 3곳 · 준비 중 7곳 — 본오 한양아파트, 호수공원 대림아파트, 안산고잔6차 푸르지오의 단지별 Q&amp;A를 지금 볼 수 있습니다.</p>
+          <span class="hub-cat-go">안산 아파트 보기</span>
+        </a>
+        <a class="hub-cat" id="siheung" href="siheung.html">
+          <span class="hub-cat-kicker">월곶 · 은행 · 대야 · 능곡 · 정왕 · 배곧</span>
+          <h3>시흥 아파트 10곳</h3>
+          <p>공개 0곳 · 준비 중 10곳 — 단지별 Q&amp;A를 매주 3곳씩 차례로 공개합니다. 공개 전이라도 전화로 증상과 동네를 안내합니다.</p>
+          <span class="hub-cat-go">시흥 아파트 보기</span>
+        </a>
       </div>
 
-      <p class="hub-region-note">공개 순서: 1주차 안산 3곳 → 2주차 안산 3곳 → 3주차 안산 3곳 → 4주차 안산 1곳·시흥 2곳 → 5주차 시흥 3곳 → 6주차 시흥 3곳 → 7주차 시흥 2곳.</p>
-
       <div class="note-box" style="margin-top:22px;">
-        <strong>제휴 안내:</strong> 단지명은 출동 지역 안내를 위한 것이며, 각 단지·관리사무소와의 공식 제휴 관계는 없습니다. 공개 일정과 순서는 사진 준비 상황에 따라 조정될 수 있습니다.
+        <strong>공개 현황:</strong> 안산 아파트 3곳 공개 · 시흥 아파트 0곳 공개 (전체 20곳 중 3곳 공개). 매주 3곳씩 순차 공개합니다.
       </div>
 
       <nav class="pager" aria-label="관련 안내" style="margin-top:24px;">
         <a href="../index.html#apt">
           <strong>아파트 안내 (메인)</strong>
-          <span>대단지 아파트 출동 안내와 단지 카드를 한곳에서 보기</span>
+          <span>대단지 아파트 출동 안내와 공개 단지 카드 보기</span>
         </a>
         <a href="../index.html#pricing">
           <strong>요금표</strong>
-          <span>변기 4만 원~ · 싱크대·하수구·욕실 7만 원~ · 고압세척 40만 원~</span>
+          <span>변기 40,000원부터 · 싱크대·하수구·욕실 70,000원부터 · 고압세척 400,000원부터</span>
         </a>
-        <a href="../index.html#faq">
-          <strong>자주 묻는 질문 (메인)</strong>
-          <span>출장비·야간 할증·공용관·세입자 부담 등</span>
+        <a href="../leak.html">
+          <strong>누수 수리·책임·보험 안내</strong>
+          <span>누수 수리 비용, 자가진단, 원인, 책임·보험 처리 7문항</span>
         </a>
-        <a href="#workplace-qa">
-          <strong>주택·상가·공단 Q&amp;A</strong>
-          <span>빌라 반지하·식당 주방·반월·시화공단 질문 준비 현황</span>
+        <a href="../leak-detect.html">
+          <strong>누수 탐지 비용·방법 안내</strong>
+          <span>누수 탐지 비용, 절차, 탐지기 원리, 출장비</span>
         </a>
       </nav>
     </div>
@@ -558,7 +561,7 @@
         <details id="hq-2">
           <summary>아직 공개되지 않은 단지의 Q&amp;A는 언제 볼 수 있나요?</summary>
           <div class="faq-a">
-            <p>안산·시흥 20개 단지의 Q&amp;A를 매주 3곳씩 7주에 걸쳐 차례로 공개합니다. 1주차 3개 단지는 지금 이 페이지에서 볼 수 있고, 2~7주차 17개 단지는 아래 공개 순서에 이름만 먼저 표시해 두었습니다. 공개가 완료되면 이 페이지와 메인 페이지의 아파트 안내에서 바로 연결됩니다.</p>
+            <p>안산·시흥 20개 단지의 Q&amp;A를 매주 3곳씩 7주에 걸쳐 차례로 공개합니다. 1주차 3개 단지는 지금 이 페이지에서 볼 수 있고, 2~7주차 17개 단지는 아래 안산 아파트·시흥 아파트 카테고리에서 단지 이름과 공개 순서를 확인할 수 있습니다. 공개가 완료되면 해당 카테고리와 메인 아파트 안내에서 바로 연결됩니다.</p>
           </div>
         </details>
 
@@ -618,10 +621,12 @@
       </ul>
     </div>
     <div>
-      <p class="f-title">아파트 안내</p>
+      <p class="f-title">아파트·누수 안내</p>
       <ul class="f-links">
-        <li><a href="../index.html#apt">아파트 전체</a></li>
-        <li><a href="../index.html#workplace">주택·상가·공단 안내</a></li>
+        <li><a href="ansan.html">안산 아파트 10곳</a></li>
+        <li><a href="siheung.html">시흥 아파트 10곳</a></li>
+        <li><a href="../leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="../leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="bono-hanyang.html">본오 한양아파트</a></li>
         <li><a href="hosu-daerim.html">호수공원 대림아파트</a></li>
         <li><a href="gojan6-prugio.html">안산고잔6차 푸르지오</a></li>

@@ -16,6 +16,7 @@
 <meta property="og:site_name" content="하형배관">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" type="image/avif" imagesrcset="../images/apt-gojan6-hero-480.avif 480w, ../images/apt-gojan6-hero-800.avif 800w" imagesizes="(max-width: 600px) 100vw, 480px" fetchpriority="high">
 <link rel="stylesheet" href="../style.css?v=20261218-1">
 <script type="application/ld+json">
 {
@@ -61,46 +62,71 @@
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "변기 막힘 뚫기"
+          "name": "변기 막힘 (40,000원부터)"
         },
-        "price": "40000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "40000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "싱크대 막힘 뚫기"
+          "name": "싱크대 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수구 막힘 뚫기"
+          "name": "하수구 막힘 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "욕실 배수구·스케일링"
+          "name": "욕실 배수구·스케일링 (70,000원부터)"
         },
-        "price": "70000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "70000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "하수관로 고압세척"
+          "name": "고압세척 (400,000원부터)"
         },
-        "price": "400000",
-        "priceCurrency": "KRW"
+        "priceSpecification": {
+          "@type": "UnitPriceSpecification",
+          "price": "400000",
+          "priceCurrency": "KRW",
+          "valueAddedTaxIncluded": true,
+          "description": "기본 작업 기준 시작가, 현장 상태에 따라 달라짐"
+        }
       },
       {
         "@type": "Offer",
@@ -138,10 +164,9 @@
   "description": "안산 상록구 사동 안산고잔6차 푸르지오(2005년 준공, 1,790세대) 싱크대 역류, 세탁실 악취, 욕실 코킹·분배기 연결부 누수 안내. 원인 확인 후 범위와 비용을 먼저 안내하고 동의 시 진행. 24시간 010-5622-5550.",
   "offers": {
     "@type": "Offer",
-    "availability": "https://schema.org/InStock",
     "priceCurrency": "KRW",
-    "price": "40000",
-    "description": "현장 확인 후 범위와 비용을 먼저 안내하고 동의 시 진행 (누수탐지·누수공사는 금액 미정)"
+    "availability": "https://schema.org/InStock",
+    "description": "현장 확인 후 견적, 방문 상담 무료"
   }
 }
 </script>
@@ -303,7 +328,9 @@
         <nav class="crumb" aria-label="현재 위치">
           <a href="../index.html">홈</a>
           <span class="sep" aria-hidden="true">›</span>
-          <a href="./">질문·답변(Q&amp;A)</a>
+          <a href="./">아파트</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <a href="ansan.html">안산 아파트</a>
           <span class="sep" aria-hidden="true">›</span>
           <span aria-current="page">안산고잔6차 푸르지오</span>
         </nav>
@@ -339,7 +366,11 @@
       </div>
 
       <figure class="hero-visual">
-        <img src="../images/apt-gojan6-hero.webp" width="1000" height="1333" alt="안산고잔6차 푸르지오 내시경 점검 — 변기 옆에서 배관 내시경 화면으로 관 안쪽을 확인하는 작업" fetchpriority="high">
+        <picture>
+          <source type="image/avif" srcset="../images/apt-gojan6-hero-480.avif 480w, ../images/apt-gojan6-hero-800.avif 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <source type="image/webp" srcset="../images/apt-gojan6-hero-480.webp 480w, ../images/apt-gojan6-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px">
+          <img src="../images/apt-gojan6-hero.webp?v=20261221" srcset="../images/apt-gojan6-hero-480.webp 480w, ../images/apt-gojan6-hero-800.webp 800w" sizes="(max-width: 600px) 100vw, 480px" width="800" height="1066" alt="안산고잔6차 푸르지오 내시경 점검 — 변기 옆에서 배관 내시경 화면으로 관 안쪽을 확인하는 작업" fetchpriority="high" decoding="async">
+        </picture>
         <figcaption><span>안산 중앙동</span> 변기 배관 내시경 점검 · 장비를 펼쳐 관 안을 직접 확인</figcaption>
       </figure>
     </div>
@@ -432,7 +463,7 @@
 
       <div class="case-grid">
         <article class="c-card">
-          <img src="../images/apt-gojan6-1.webp" width="900" height="675" alt="안산고잔6차 푸르지오 배수구 이물질 제거 — 머리카락과 기름 덩어리를 걷어내고 고압세척하는 작업" loading="lazy">
+          <img decoding="async" src="../images/apt-gojan6-1.webp?v=20261221" width="900" height="675" alt="안산고잔6차 푸르지오 배수구 이물질 제거 — 머리카락과 기름 덩어리를 걷어내고 고압세척하는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">배수구 이물질</p>
             <h3>배수구에서 올라온 덩어리</h3>
@@ -440,7 +471,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-gojan6-2.webp" width="800" height="1067" alt="안산고잔6차 푸르지오 누수 보수 — 확인된 구간만 열어 보수하고 모르타르로 마감한 바닥" loading="lazy">
+          <img decoding="async" src="../images/apt-gojan6-2.webp?v=20261221" width="800" height="1067" alt="안산고잔6차 푸르지오 누수 보수 — 확인된 구간만 열어 보수하고 모르타르로 마감한 바닥" loading="lazy">
           <div class="c-body">
             <p class="c-tag">누수 보수 마감</p>
             <h3>보수 범위만 남기고 마감</h3>
@@ -448,7 +479,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-gojan6-3.webp" width="900" height="675" alt="안산고잔6차 푸르지오 변기 트랩 — 변기 안쪽에 고착된 스케일과 이물질을 확인하는 모습" loading="lazy">
+          <img decoding="async" src="../images/apt-gojan6-3.webp?v=20261221" width="900" height="675" alt="안산고잔6차 푸르지오 변기 트랩 — 변기 안쪽에 고착된 스케일과 이물질을 확인하는 모습" loading="lazy">
           <div class="c-body">
             <p class="c-tag">변기 트랩</p>
             <h3>변기 안쪽도 확인합니다</h3>
@@ -456,7 +487,7 @@
           </div>
         </article>
         <article class="c-card">
-          <img src="../images/apt-gojan6-hero.webp" width="1000" height="1333" alt="안산고잔6차 푸르지오 내시경 점검 — 변기 옆에서 배관 내시경 화면으로 관 안쪽을 확인하는 작업" loading="lazy">
+          <img decoding="async" src="../images/apt-gojan6-hero.webp?v=20261221" width="800" height="1066" alt="안산고잔6차 푸르지오 내시경 점검 — 변기 옆에서 배관 내시경 화면으로 관 안쪽을 확인하는 작업" loading="lazy">
           <div class="c-body">
             <p class="c-tag">내시경 점검</p>
             <h3>눈으로 안 보이는 곳부터</h3>
@@ -651,7 +682,10 @@
       <p class="f-title">아파트 안내</p>
       <ul class="f-links">
         <li><a href="../index.html#apt">아파트 전체</a></li>
-        <li><a href="./">질문·답변(Q&amp;A) 허브</a></li>
+        <li><a href="./">아파트 Q&amp;A 허브</a></li>
+        <li><a href="ansan.html">안산 아파트 10곳</a></li>
+        <li><a href="../leak.html">누수 수리·책임·보험 안내</a></li>
+        <li><a href="../leak-detect.html">누수 탐지 비용·방법 안내</a></li>
         <li><a href="bono-hanyang.html">본오 한양아파트</a></li>
         <li><a href="hosu-daerim.html">호수공원 대림아파트</a></li>
         <li><a href="gojan6-prugio.html">안산고잔6차 푸르지오</a></li>
